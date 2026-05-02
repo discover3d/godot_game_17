@@ -1,0 +1,6 @@
+version: 1
+tasks:
+  test: |
+    godot --headless --path . \
+          -s addons/gut/gut_cmdln.gd \
+          -gdir=res://test -gexit

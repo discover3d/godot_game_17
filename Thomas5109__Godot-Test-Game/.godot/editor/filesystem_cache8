@@ -1,0 +1,142 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1721341579
+icon.svg::CompressedTexture2D::1472194734361218848::1721336204::1721336219::1::::<><>::
+Jogo1.tscn::PackedScene::2214211078348563701::1721340132::0::1::::<><>::uid://dnewm1ro8dkch::::res://Assets/Sprite Pack 2/2 - Mr. Mochi/Idle (32 x 32).png
+::res://Assets/::1721336803
+::res://Assets/Mini FX, Items & UI/::1721336824
+LICENSE.txt::TextFile::-1::1721336746::0::1::::<><>::
+::res://Assets/Mini FX, Items & UI/Common Pick-ups/::1721336876
+Coin (16 x 16).png::CompressedTexture2D::2776032976983493867::1721336746::1721336876::1::::<><>::
+Health_Kit (16 x 16).png::CompressedTexture2D::475535230947319671::1721336746::1721336876::1::::<><>::
+Heart_Spin (16 x 16).png::CompressedTexture2D::1398202236314281623::1721336746::1721336876::1::::<><>::
+Small_Coin (16 x 16).png::CompressedTexture2D::5676233031140707332::1721336746::1721336876::1::::<><>::
+Treasure_Chest (32 x 16).png::CompressedTexture2D::4866991201035957830::1721336746::1721336876::1::::<><>::
+Wrapped_Presents (16 x 16).png::CompressedTexture2D::7346617999343916785::1721336747::1721336876::1::::<><>::
+::res://Assets/Mini FX, Items & UI/Effects/::1721336876
+Bright_Sparkle (16 x 16).png::CompressedTexture2D::2162105987722473124::1721336747::1721336876::1::::<><>::
+Cloud_Poof (16 x 16).png::CompressedTexture2D::2070145004714403672::1721336747::1721336876::1::::<><>::
+Dust (16 x 16).png::CompressedTexture2D::7510138068923557671::1721336747::1721336876::1::::<><>::
+Explosion_Poof (16 x 16).png::CompressedTexture2D::6330223359161018231::1721336747::1721336876::1::::<><>::
+Yellow_Sparkle (16 x 16).png::CompressedTexture2D::3668309118079292780::1721336747::1721336876::1::::<><>::
+::res://Assets/Mini FX, Items & UI/Food Items/::1721336876
+Bottled_Drinks (16 x 16).png::CompressedTexture2D::5919308549745796361::1721336747::1721336876::1::::<><>::
+Burger_&_Fries (16 x 16).png::CompressedTexture2D::342396666050188257::1721336747::1721336876::1::::<><>::
+Cake_Slices (16 x 16).png::CompressedTexture2D::7422747006684849329::1721336747::1721336876::1::::<><>::
+Chocolate_Bars (16 x 16).png::CompressedTexture2D::1546584674392053867::1721336747::1721336876::1::::<><>::
+Fruits (16 x 16).png::CompressedTexture2D::3593698386676936685::1721336747::1721336876::1::::<><>::
+Grilled_Panini (16 x 16).png::CompressedTexture2D::5973169000240865016::1721336747::1721336876::1::::<><>::
+Ice_Cream_Cones (16 x 16).png::CompressedTexture2D::1901600222757508240::1721336747::1721336876::1::::<><>::
+Milk_Cartons (16 x 16).png::CompressedTexture2D::790524157904544315::1721336747::1721336876::1::::<><>::
+Pancake_Stack (16 x 16).png::CompressedTexture2D::7028030886408168672::1721336747::1721336876::1::::<><>::
+Salad_Bowl (16 x 16).png::CompressedTexture2D::1443970751958922662::1721336747::1721336876::1::::<><>::
+Sushi_Variety (16 x 16).png::CompressedTexture2D::2761834456611952803::1721336747::1721336876::1::::<><>::
+Wrapped_Candies (16 x 16).png::CompressedTexture2D::6313963715458400220::1721336747::1721336876::1::::<><>::
+::res://Assets/Mini FX, Items & UI/Mini UI/::1721336876
+Health_Indicator_Black_Outline (8 x 8).png::CompressedTexture2D::4999975411186811788::1721336747::1721336876::1::::<><>::
+Health_Indicator_White_Outline (8 x 8).png::CompressedTexture2D::2972755023286759436::1721336747::1721336876::1::::<><>::
+Mouse_Icons_Outlined (16 x 16).png::CompressedTexture2D::7951913149746327957::1721336747::1721336876::1::::<><>::
+Mouse_Icons_Outlined_Drop-shadowed (16 x 16).png::CompressedTexture2D::1222138848258538335::1721336747::1721336876::1::::<><>::
+Speech_Emotes (16 x 16).png::CompressedTexture2D::5302638629978161299::1721336747::1721336876::1::::<><>::
+Timer_Coin_Numbers_Drop-shadowed (8 x 8).png::CompressedTexture2D::3727566794636762982::1721336747::1721336876::1::::<><>::
+Timer_Coin_Numbers_Outlined (8 x 8).png::CompressedTexture2D::8710600637410184630::1721336747::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/::1721336839
+LICENSE.txt::TextFile::-1::1721336759::0::1::::<><>::
+::res://Assets/Seasonal Tilesets/1 - Grassland/::1721336876
+Extra_plants (16 x 16).png::CompressedTexture2D::320760261770222175::1721336759::1721336876::1::::<><>::
+Grassland_entities (16 x 16).png::CompressedTexture2D::1354196763102276402::1721336759::1721336876::1::::<><>::
+Terrain (16 x 16).png::CompressedTexture2D::4311520265774076399::1721336759::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/1 - Grassland/Background parts/::1721336876
+1 - Foreground_scenery.png::CompressedTexture2D::2835206503128879328::1721336759::1721336876::1::::<><>::
+2 - Hills.png::CompressedTexture2D::8805620855903301969::1721336759::1721336876::1::::<><>::
+3 - Cloud_cover_1.png::CompressedTexture2D::1203705004448101259::1721336759::1721336876::1::::<><>::
+4 - Cloud_cover_2.png::CompressedTexture2D::4185132545446770027::1721336759::1721336876::1::::<><>::
+5 - Sky_color.png::CompressedTexture2D::1626219286544595683::1721336760::1721336876::1::::<><>::
+_Complete_static_BG_(288 x 208).png::CompressedTexture2D::8028920926190560737::1721336759::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/2 - Autumn Forest/::1721336876
+Autumn_entities (16 x 16).png::CompressedTexture2D::3538456934310230220::1721336760::1721336876::1::::<><>::
+Terrain (16 x 16).png::CompressedTexture2D::7385350875735302149::1721336760::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/2 - Autumn Forest/Background parts/::1721336876
+1 - Leaf_top.png::CompressedTexture2D::2285404893891162901::1721336760::1721336876::1::::<><>::
+2 - Trees.png::CompressedTexture2D::8953296502836081512::1721336760::1721336876::1::::<><>::
+3 - Bottom_leaf_piles.png::CompressedTexture2D::1087476238270796362::1721336760::1721336876::1::::<><>::
+4 - Tree_row_BG_1.png::CompressedTexture2D::5698746912251664476::1721336760::1721336876::1::::<><>::
+5 - Tree_row_BG_2.png::CompressedTexture2D::93622162030251858::1721336760::1721336876::1::::<><>::
+6 - Distant_trees.png::CompressedTexture2D::1208912110723686269::1721336760::1721336876::1::::<><>::
+_Complete_static_BG_(288 x 208).png::CompressedTexture2D::8380228609663960617::1721336760::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/3 - Tropics/::1721336876
+Terrain (16 x 16).png::CompressedTexture2D::1438749708439158916::1721336760::1721336876::1::::<><>::
+Tropics_entities (16 x 16).png::CompressedTexture2D::7323417471812623709::1721336760::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/3 - Tropics/Background parts/::1721336876
+1 - Waters_version_1.png::CompressedTexture2D::35444563410276586::1721336760::1721336876::1::::<><>::
+2 - Waters_version_2.png::CompressedTexture2D::5653958495411443939::1721336760::1721336876::1::::<><>::
+3 - Floating_clouds.png::CompressedTexture2D::3194284728463530071::1721336760::1721336876::1::::<><>::
+4 - Background_clouds.png::CompressedTexture2D::3823708727408214016::1721336760::1721336876::1::::<><>::
+5 - Sky_color.png::CompressedTexture2D::2059447346145510510::1721336760::1721336876::1::::<><>::
+_Complete_static_BG_(288 x 208).png::CompressedTexture2D::7280306419636065710::1721336760::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/4 - Winter World/::1721336876
+Terrain (16 x 16).png::CompressedTexture2D::6897998893303759185::1721336760::1721336876::1::::<><>::
+Winter_entities (16 x 16).png::CompressedTexture2D::5743041319587127021::1721336760::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/4 - Winter World/Background parts/::1721336876
+1 - Snowy_foreground_area.png::CompressedTexture2D::4642452397069438209::1721336760::1721336876::1::::<><>::
+2 - Smaller_mountains.png::CompressedTexture2D::9100568623190742042::1721336760::1721336876::1::::<><>::
+3 - Big_mountain_BG.png::CompressedTexture2D::1267954750441102093::1721336760::1721336876::1::::<><>::
+_Complete_static_BG_(288 x 208).png::CompressedTexture2D::2450618948741844615::1721336760::1721336876::1::::<><>::
+::res://Assets/Seasonal Tilesets/5 - Misc. universal tiles/::1721336876
+Blocks (16 x 16).png::CompressedTexture2D::3420895210880272308::1721336760::1721336876::1::::<><>::
+Bubbling_Oil_frames (16 x 32).png::CompressedTexture2D::4541007057797082374::1721336760::1721336876::1::::<><>::
+Flowers (16 x 16).png::CompressedTexture2D::6337812080597663598::1721336760::1721336876::1::::<><>::
+House (112 x 96).png::CompressedTexture2D::1799227535110922766::1721336760::1721336876::1::::<><>::
+Lava_frames (16 x 32).png::CompressedTexture2D::8400957969706930980::1721336760::1721336876::1::::<><>::
+Metal_Wire_fence (16 x 16).png::CompressedTexture2D::2620545691140836327::1721336760::1721336876::1::::<><>::
+Rock_shape (16 x 16).png::CompressedTexture2D::622098173163688951::1721336760::1721336876::1::::<><>::
+Snack_machine_Bench_Trash_bin (16 x 16).png::CompressedTexture2D::6146791213463786972::1721336761::1721336876::1::::<><>::
+Water_frames (16 x 32).png::CompressedTexture2D::507514799424713651::1721336761::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/::1721336853
+LICENSE.txt::TextFile::-1::1721336766::0::1::::<><>::
+::res://Assets/Sprite Pack 2/1 - Onion Lad/::1721336876
+Hurt (16 x 16).png::CompressedTexture2D::1895220285108546412::1721336766::1721336876::1::::<><>::
+Idle (16 x 16).png::CompressedTexture2D::3243279064527820451::1721336766::1721336876::1::::<><>::
+Inner_Fists (16 x 16).png::CompressedTexture2D::2183357163194976342::1721336766::1721336876::1::::<><>::
+Outer_Fists (16 x 16).png::CompressedTexture2D::8864605706383804213::1721336766::1721336876::1::::<><>::
+Run_&_Jump (16 x 16).png::CompressedTexture2D::3543028624501920213::1721336766::1721336876::1::::<><>::
+Standing_&_Jump_Punching (16 x 16).png::CompressedTexture2D::6345477494943165037::1721336766::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/2 - Mr. Mochi/::1721336876
+Hurt (32 x 32).png::CompressedTexture2D::693697897170414527::1721336766::1721336876::1::::<><>::
+Idle (32 x 32).png::CompressedTexture2D::8081333125306787611::1721336766::1721336876::1::::<><>::
+Jumping (32 x 32).png::CompressedTexture2D::4509066858324224209::1721336766::1721336876::1::::<><>::
+Running (32 x 32).png::CompressedTexture2D::2356745234064934093::1721336766::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/3 - Octi/::1721336876
+Hurt (16 x 16).png::CompressedTexture2D::5480187070734692966::1721336766::1721336876::1::::<><>::
+Idle_&_Movement (16 x 16).png::CompressedTexture2D::7480525699670170148::1721336766::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/4 - Robo Pumpkin/::1721336876
+Hurt (16 x 16).png::CompressedTexture2D::8886341786081732787::1721336766::1721336876::1::::<><>::
+Standing (16 x 16).png::CompressedTexture2D::8021365411249434947::1721336766::1721336876::1::::<><>::
+Walking (16 x 16).png::CompressedTexture2D::1670719863415868620::1721336766::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/5 - Daikon/::1721336876
+Hopping (16 x 32).png::CompressedTexture2D::3372351592729059056::1721336766::1721336876::1::::<><>::
+Hurt (16 x 32).png::CompressedTexture2D::6301145371778896386::1721336766::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/6 - Robo Totem/::1721336876
+Armored_Standing (16 x 32).png::CompressedTexture2D::6363436861345276411::1721336766::1721336876::1::::<><>::
+Armored_Walking (16 x 32).png::CompressedTexture2D::1697371488604820762::1721336766::1721336876::1::::<><>::
+Hurt (16 x 16).png::CompressedTexture2D::461280627032141655::1721336766::1721336876::1::::<><>::
+Walking (16 x 16).png::CompressedTexture2D::612370784516449634::1721336767::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/7 - Rocket Cherry/::1721336876
+Flying (16 x 32).png::CompressedTexture2D::4152314286483035968::1721336767::1721336876::1::::<><>::
+Hopping (16 x 32).png::CompressedTexture2D::2496134661420780582::1721336767::1721336876::1::::<><>::
+Hurt (16 x 32).png::CompressedTexture2D::5910535751649544277::1721336767::1721336876::1::::<><>::
+Hurt_Falling (16 x 32).png::CompressedTexture2D::5258285232344368067::1721336767::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/8 - Comrade Cheese Puff/::1721336876
+Dropped_Bomb (8 x 8).png::CompressedTexture2D::1519056035974254021::1721336767::1721336876::1::::<><>::
+Hurt (16 x 16).png::CompressedTexture2D::766685905567521235::1721336767::1721336876::1::::<><>::
+Missile (16 x 8).png::CompressedTexture2D::8494240696947390701::1721336767::1721336876::1::::<><>::
+Running_Away (16 x 16).png::CompressedTexture2D::6330961633139357717::1721336767::1721336876::1::::<><>::
+Tank_Movement (32 x 32).png::CompressedTexture2D::5243538275290028266::1721336767::1721336876::1::::<><>::
+::res://Assets/Sprite Pack 2/9 - Snip Snap Crab/::1721336876
+Claw_Animations (16 x 16).png::CompressedTexture2D::7536123046615000886::1721336767::1721336876::1::::<><>::
+Hurt (32 x 32).png::CompressedTexture2D::6930446799103431589::1721336767::1721336876::1::::<><>::
+Movement_(Flip_image_back_and_forth) (32 x 32).png::CompressedTexture2D::8362451187118913920::1721336767::1721336876::1::::<><>::
+Reaching_to_Pinch (32 x 32).png::CompressedTexture2D::8321485158852302136::1721336767::1721336876::1::::<><>::
+::res://Levels/::1721341562
+JWorld-1.tscn::PackedScene::3801073212823221821::1721341562::0::1::::<><>::uid://b2osdx3qumjql::::res://Assets/Seasonal Tilesets/1 - Grassland/Terrain (16 x 16).png<>res://Scripts/CharacterBody2D.gd<>uid://dnewm1ro8dkch::::res://Assets/Sprite Pack 2/2 - Mr. Mochi/Idle (32 x 32).png<>uid://tj8om2hg4435::::res://Assets/Seasonal Tilesets/1 - Grassland/Grassland_entities (16 x 16).png
+::res://Scripts/::1721340470
+CharacterBody2D.gd::GDScript::-1::1721340470::0::1::::<>CharacterBody2D<>::

@@ -1,0 +1,69 @@
+[gd_scene load_steps=8 format=3 uid="uid://b2637a44hsksm"]
+
+[ext_resource type="Script" path="res://script/Entities/Enemies/Zombie.cs" id="1_pi45e"]
+[ext_resource type="Texture2D" uid="uid://c48oxk6ryy5i2" path="res://art/sprite/zombie/zombie_walk_3.png" id="2_sbl4x"]
+[ext_resource type="AnimationLibrary" uid="uid://chluox82sy3om" path="res://art/animation/zombie/animlib_zombie.res" id="3_hb4sv"]
+[ext_resource type="AnimationNodeStateMachine" uid="uid://b2umflovovgts" path="res://art/animation/zombie/state_machine_zombie.tres" id="4_rwd6e"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mf8fl"]
+radius = 23.68
+height = 91.15
+
+[sub_resource type="Animation" id="Animation_nuri8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Renderer:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yoj04"]
+_data = {
+"RESET": SubResource("Animation_nuri8")
+}
+
+[node name="Zombie" type="CharacterBody2D" node_paths=PackedStringArray("_animationTree")]
+z_index = 5
+collision_layer = 4
+collision_mask = 7
+motion_mode = 1
+script = ExtResource("1_pi45e")
+_speed = 40.0
+_maxHealth = 200
+_animationTree = NodePath("AnimationTree")
+
+[node name="Renderer" type="Sprite2D" parent="."]
+z_index = 1
+scale = Vector2(4, 4)
+texture = ExtResource("2_sbl4x")
+offset = Vector2(0, -12)
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="Collider" type="CollisionShape2D" parent="."]
+position = Vector2(-1, -38)
+shape = SubResource("CapsuleShape2D_mf8fl")
+debug_color = Color(0.854902, 0.337255, 0.380392, 0.733333)
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_yoj04"),
+"animlib_zombie": ExtResource("3_hb4sv")
+}
+tree_root = ExtResource("4_rwd6e")
+parameters/conditions/is_dead = false
+parameters/MainController/Add2/add_amount = 1.0
+"parameters/MainController/Add2 2/add_amount" = 1.0
+parameters/MainController/Movement/blend_position = 0.666
+parameters/MainController/attack/active = false
+parameters/MainController/attack/internal_active = false
+parameters/MainController/attack/request = 0
+parameters/MainController/damage/active = false
+parameters/MainController/damage/internal_active = false
+parameters/MainController/damage/request = 0

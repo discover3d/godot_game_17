@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://6myb4e2brjbe"]
+
+[ext_resource type="Script" path="res://script/Entities/Projectile.cs" id="1_uh5ba"]
+[ext_resource type="Texture2D" uid="uid://0imxvatf7tq3" path="res://art/sprite/entity_sheet.png" id="2_b5fkc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1gaq6"]
+radius = 16.74
+
+[node name="Fire" type="RigidBody2D"]
+z_index = 5
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 4
+mass = 0.1
+gravity_scale = 0.0
+lock_rotation = true
+max_contacts_reported = 1
+contact_monitor = true
+script = ExtResource("1_uh5ba")
+
+[node name="Renderer" type="Sprite2D" parent="."]
+z_index = 1
+scale = Vector2(4, 4)
+texture = ExtResource("2_b5fkc")
+offset = Vector2(3, 0)
+region_enabled = true
+region_rect = Rect2(0, 32, 16, 16)
+
+[node name="Collider" type="CollisionShape2D" parent="."]
+position = Vector2(11, 0)
+shape = SubResource("CircleShape2D_1gaq6")
+debug_color = Color(0.380392, 0.768627, 0.270588, 0.419608)

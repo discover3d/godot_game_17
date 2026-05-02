@@ -1,0 +1,88 @@
+[gd_resource type="AnimationNodeStateMachine" load_steps=18 format=3 uid="uid://b2umflovovgts"]
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_cfxoj"]
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_eekfl"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_32rxr"]
+animation = &"animlib_zombie/attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_78mtv"]
+animation = &"animlib_zombie/damage"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fjgay"]
+animation = &"animlib_zombie/empty"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_c5ont"]
+animation = &"animlib_zombie/empty"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8814n"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_x5pkh"]
+animation = &"animlib_zombie/walk"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_jwctl"]
+animation = &"animlib_zombie/empty"
+
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_d16c3"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_8814n")
+blend_point_0/pos = -1.0
+blend_point_1/node = SubResource("AnimationNodeAnimation_x5pkh")
+blend_point_1/pos = 0.9
+blend_point_2/node = SubResource("AnimationNodeAnimation_jwctl")
+blend_point_2/pos = 0.0
+min_space = 0.0
+max_space = 1.1
+blend_mode = 1
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_re72n"]
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_52p2u"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_fq85l"]
+graph_offset = Vector2(-1466.69, 255.633)
+nodes/Add2/node = SubResource("AnimationNodeAdd2_eekfl")
+nodes/Add2/position = Vector2(400, 420)
+"nodes/Add2 2/node" = SubResource("AnimationNodeAdd2_cfxoj")
+"nodes/Add2 2/position" = Vector2(220, 540)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_c5ont")
+nodes/Animation/position = Vector2(-340, 680)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_32rxr")
+"nodes/Animation 2/position" = Vector2(-340, 820)
+"nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_78mtv")
+"nodes/Animation 3/position" = Vector2(-340, 500)
+"nodes/Animation 4/node" = SubResource("AnimationNodeAnimation_fjgay")
+"nodes/Animation 4/position" = Vector2(-340, 360)
+nodes/Movement/node = SubResource("AnimationNodeBlendSpace1D_d16c3")
+nodes/Movement/position = Vector2(220, 360)
+nodes/attack/node = SubResource("AnimationNodeOneShot_re72n")
+nodes/attack/position = Vector2(20, 680)
+nodes/damage/node = SubResource("AnimationNodeOneShot_52p2u")
+nodes/damage/position = Vector2(20, 360)
+nodes/output/position = Vector2(560, 420)
+node_connections = [&"Add2", 0, &"Movement", &"Add2", 1, &"Add2 2", &"Add2 2", 0, &"damage", &"Add2 2", 1, &"attack", &"attack", 0, &"Animation", &"attack", 1, &"Animation 2", &"damage", 0, &"Animation 4", &"damage", 1, &"Animation 3", &"output", 0, &"Add2"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_6sj8k"]
+animation = &"animlib_zombie/death"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tfhft"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8hv3v"]
+advance_mode = 2
+advance_condition = &"is_dead"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_lwggw"]
+switch_mode = 2
+advance_mode = 2
+
+[resource]
+states/End/position = Vector2(619, 100)
+states/MainController/node = SubResource("AnimationNodeBlendTree_fq85l")
+states/MainController/position = Vector2(248, 100)
+states/Start/position = Vector2(90, 100)
+states/animlib_zombie_death/node = SubResource("AnimationNodeAnimation_6sj8k")
+states/animlib_zombie_death/position = Vector2(455, 100)
+transitions = ["Start", "MainController", SubResource("AnimationNodeStateMachineTransition_tfhft"), "MainController", "animlib_zombie_death", SubResource("AnimationNodeStateMachineTransition_8hv3v"), "animlib_zombie_death", "End", SubResource("AnimationNodeStateMachineTransition_lwggw")]
+graph_offset = Vector2(-846, -64)

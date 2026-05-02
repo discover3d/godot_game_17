@@ -1,0 +1,72 @@
+[gd_resource type="AnimationNodeStateMachine" load_steps=14 format=3 uid="uid://ruy5n2k50wgf"]
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_js7it"]
+filters = ["Renderer:modulate"]
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_eekfl"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_eq5gh"]
+animation = &"empty"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_78mtv"]
+animation = &"damage"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fjgay"]
+animation = &"empty"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_x22x3"]
+animation = &"invincibility"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8814n"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_x5pkh"]
+animation = &"move"
+
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_d16c3"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_8814n")
+blend_point_0/pos = -1.0
+blend_point_1/node = SubResource("AnimationNodeAnimation_x5pkh")
+blend_point_1/pos = 1.0
+min_space = 0.0
+max_space = 1.1
+blend_mode = 1
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_52p2u"]
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_m1b6a"]
+filters = ["Renderer:modulate"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_fq85l"]
+graph_offset = Vector2(-1285.57, 346.862)
+nodes/Add2/node = SubResource("AnimationNodeAdd2_eekfl")
+nodes/Add2/position = Vector2(400, 420)
+"nodes/Add2 2/node" = SubResource("AnimationNodeAdd2_js7it")
+"nodes/Add2 2/position" = Vector2(220, 520)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_x22x3")
+nodes/Animation/position = Vector2(-180, 820)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_eq5gh")
+"nodes/Animation 2/position" = Vector2(-180, 680)
+"nodes/Animation 3/node" = SubResource("AnimationNodeAnimation_78mtv")
+"nodes/Animation 3/position" = Vector2(-180, 540)
+"nodes/Animation 4/node" = SubResource("AnimationNodeAnimation_fjgay")
+"nodes/Animation 4/position" = Vector2(-180, 400)
+nodes/Movement/node = SubResource("AnimationNodeBlendSpace1D_d16c3")
+nodes/Movement/position = Vector2(220, 360)
+nodes/damage/node = SubResource("AnimationNodeOneShot_52p2u")
+nodes/damage/position = Vector2(0, 400)
+nodes/invincibility/node = SubResource("AnimationNodeOneShot_m1b6a")
+nodes/invincibility/position = Vector2(0, 680)
+nodes/output/position = Vector2(560, 420)
+node_connections = [&"Add2", 0, &"Movement", &"Add2", 1, &"Add2 2", &"Add2 2", 0, &"damage", &"Add2 2", 1, &"invincibility", &"damage", 0, &"Animation 4", &"damage", 1, &"Animation 3", &"invincibility", 0, &"Animation 2", &"invincibility", 1, &"Animation", &"output", 0, &"Add2"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tfhft"]
+advance_mode = 2
+
+[resource]
+states/End/position = Vector2(541, 100)
+states/MainController/node = SubResource("AnimationNodeBlendTree_fq85l")
+states/MainController/position = Vector2(389, 100)
+states/Start/position = Vector2(231, 100)
+transitions = ["Start", "MainController", SubResource("AnimationNodeStateMachineTransition_tfhft")]
+graph_offset = Vector2(-911, -69)

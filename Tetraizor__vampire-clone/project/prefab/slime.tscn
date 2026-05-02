@@ -1,0 +1,123 @@
+[gd_scene load_steps=22 format=3 uid="uid://dltvm48mk00uw"]
+
+[ext_resource type="Script" path="res://script/Entities/Enemies/Slime.cs" id="1_fhsjs"]
+[ext_resource type="Texture2D" uid="uid://0imxvatf7tq3" path="res://art/sprite/entity_sheet.png" id="1_uauq6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nawl3"]
+radius = 16.0
+
+[sub_resource type="Animation" id="Animation_6dns7"]
+resource_name = "empty"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2nh6k"]
+_data = {
+"empty": SubResource("Animation_6dns7")
+}
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_vsead"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_g6vhb"]
+animation = &"animlib_zombie/zombie_attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_q8nxm"]
+animation = &"animlib_zombie/zombie_walk"
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_6vjge"]
+filters = ["Renderer:modulate"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_25562"]
+animation = &"zombie_attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_p32wc"]
+animation = &"zombie_death"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_x33h8"]
+animation = &"zombie_walk"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_anvkf"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kxrrv"]
+advance_mode = 2
+advance_condition = &"attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ukbaq"]
+advance_mode = 2
+advance_condition = &"die"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pdvea"]
+advance_mode = 2
+advance_condition = &"die"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_l2lki"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"walk"
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_0ydwg"]
+states/Start/position = Vector2(291, 97)
+states/zombie_attack/node = SubResource("AnimationNodeAnimation_25562")
+states/zombie_attack/position = Vector2(672, 97)
+states/zombie_death/node = SubResource("AnimationNodeAnimation_p32wc")
+states/zombie_death/position = Vector2(458, 151)
+states/zombie_walk/node = SubResource("AnimationNodeAnimation_x33h8")
+states/zombie_walk/position = Vector2(458, 34)
+transitions = ["Start", "zombie_walk", SubResource("AnimationNodeStateMachineTransition_anvkf"), "zombie_walk", "zombie_attack", SubResource("AnimationNodeStateMachineTransition_kxrrv"), "zombie_attack", "zombie_death", SubResource("AnimationNodeStateMachineTransition_ukbaq"), "zombie_walk", "zombie_death", SubResource("AnimationNodeStateMachineTransition_pdvea"), "zombie_attack", "zombie_walk", SubResource("AnimationNodeStateMachineTransition_l2lki")]
+graph_offset = Vector2(-461, -123)
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_2i454"]
+graph_offset = Vector2(-1412.61, 320.131)
+nodes/Add2/node = SubResource("AnimationNodeAdd2_vsead")
+nodes/Add2/position = Vector2(20, 300)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_q8nxm")
+nodes/Animation/position = Vector2(-540, 500)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_g6vhb")
+"nodes/Animation 2/position" = Vector2(-540, 360)
+nodes/Color/node = SubResource("AnimationNodeOneShot_6vjge")
+nodes/Color/position = Vector2(-200, 440)
+nodes/Movement/node = SubResource("AnimationNodeStateMachine_0ydwg")
+nodes/Movement/position = Vector2(-200, 180)
+nodes/output/position = Vector2(200, 300)
+node_connections = [&"Add2", 0, &"Movement", &"Add2", 1, &"Color", &"Color", 0, &"Animation 2", &"Color", 1, &"Animation", &"output", 0, &"Add2"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_q1pj2"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_scgye"]
+states/End/position = Vector2(528, 100)
+states/MainTree/node = SubResource("AnimationNodeBlendTree_2i454")
+states/MainTree/position = Vector2(366, 100)
+transitions = ["Start", "MainTree", SubResource("AnimationNodeStateMachineTransition_q1pj2")]
+graph_offset = Vector2(-677, 1)
+
+[node name="Slime" type="CharacterBody2D"]
+z_index = 5
+y_sort_enabled = true
+collision_layer = 4
+collision_mask = 7
+script = ExtResource("1_fhsjs")
+_speed = 80.0
+
+[node name="Renderer" type="Sprite2D" parent="."]
+scale = Vector2(4, 4)
+texture = ExtResource("1_uauq6")
+region_enabled = true
+region_rect = Rect2(0, 16, 16, 16)
+metadata/_edit_lock_ = true
+
+[node name="Collider" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_nawl3")
+metadata/_edit_lock_ = true
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_2nh6k")
+}
+tree_root = SubResource("AnimationNodeStateMachine_scgye")
+parameters/MainTree/Add2/add_amount = 0
+parameters/MainTree/Color/active = false
+parameters/MainTree/Color/internal_active = false
+parameters/MainTree/Color/request = 0
+parameters/MainTree/Movement/conditions/attack = false
+parameters/MainTree/Movement/conditions/die = false
+parameters/MainTree/Movement/conditions/walk = false

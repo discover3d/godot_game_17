@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://ckjobhb8syboq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cbne4"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_v6yl8"]
+
+[node name="MeshInstance3D" type="MeshInstance3D"]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_cbne4")
+mesh = SubResource("BoxMesh_v6yl8")

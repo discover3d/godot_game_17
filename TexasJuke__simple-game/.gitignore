@@ -1,0 +1,24 @@
+# ── Godot-spesifiset ─────────────────────────────────────────
+.godot/                # Editorin välimuisti- ja asetuskansio
+.import/               # Generoitu asset-cache (voi luoda uudelleen)
+export.cfg             # Henkilökohtaiset export-polut
+export_presets.cfg     # Export-salasanat / SKU-avaimet
+
+# ⚠️  Älä lisää *.uid-tiedostoja ignoreen – Godot 4.4 käyttää niitä
+#     resurssiviittausten vakauteen. (katso Godot-blogi UID-muutoksista) :contentReference[oaicite:0]{index=0}
+
+*.translation          # Automaattisesti generoidut käännöstiedostot
+
+# ── Build-artefaktit ─────────────────────────────────────────
+# Poista tai lisää omien exportien mukaan
+*.pck                  # Godot paketti
+*.apk                  # Android debug/export
+*.aab                  # Android App Bundle
+build/
+bin/
+
+# ── Käyttis-kohtaiset roskat ────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+godot.zip

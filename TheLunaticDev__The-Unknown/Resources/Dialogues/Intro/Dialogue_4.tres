@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Dialogue" load_steps=3 format=3 uid="uid://bjphuk8pp2frl"]
+
+[ext_resource type="Texture2D" uid="uid://dqb208jcn3kus" path="res://Assets/Potraits/bbneutral.png" id="1_aofse"]
+[ext_resource type="Script" path="res://Scripts/Dialogue.gd" id="2_ksqtq"]
+
+[resource]
+script = ExtResource("2_ksqtq")
+id = 4
+speaker = "bb"
+expression = ExtResource("1_aofse")
+dialogue = "How did you end up here? Shouldn't you be the one to answer that question?"
+nextDialogue = 5
+prevDialogue = 3
